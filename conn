@@ -1,0 +1,10 @@
+const config = {
+    server: 'DESKTOP-NO4AOUH\\SQLEXPRESS',
+    database: 'RetailDB_051',
+    user: 'sa',
+    password: 'admin051',
+    options: {
+        trustServerCertificate: true
+    }
+};
+module.exports = config;
